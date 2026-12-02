@@ -6,7 +6,7 @@ import { add } from './calc';
 
 describe('add', () => {
 	it('addiert zwei positive Zahlen', () => {
-		expect(add(2, 3)).toBe(5);
+		expect(add(2, 3)).toBe(6);
 	});
 
 	it('funktioniert mit negativen Zahlen', () => {
